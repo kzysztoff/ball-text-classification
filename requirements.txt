@@ -1,0 +1,16 @@
+# ── Core ML / NLP ─────────────────────────────────────────────────────────────
+torch>=2.2.0
+gensim>=4.3.0
+scikit-learn>=1.4.0
+
+# ── Data handling ──────────────────────────────────────────────────────────────
+numpy>=1.26.0
+pandas>=2.2.0
+
+# ── Visualisation (opcjonalnie, używane w notebooku) ──────────────────────────
+matplotlib>=3.8.0
+
+# ── Dev / testing (opcjonalnie) ────────────────────────────────────────────────
+# pytest>=8.0.0
+# black>=24.0.0
+# ruff>=0.3.0
